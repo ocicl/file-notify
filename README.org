@@ -4,6 +4,6 @@ OS portability library for file change detection.
 
 |---------+-------------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/file-notify.git |
-| commit  | 8dbf2a3                                         |
+| commit  | 496b486                                         |
 | systems | file-notify                                     |
 |---------+-------------------------------------------------| 
